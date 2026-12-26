@@ -1,0 +1,3 @@
+*.bin -text
+*.exe -text
+canais/*.json -text
