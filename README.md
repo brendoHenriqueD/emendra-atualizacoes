@@ -2,9 +2,7 @@
 
 Versões prontas do jogo para Windows. O código do projeto não fica aqui.
 
-**[Baixar o jogo (zip, 89 MB)](https://github.com/brendoHenriqueD/emendra-atualizacoes/raw/main/Emendra_windows.zip)**
-
-Extraia a pasta inteira e abra `Emendra.exe` dentro dela.
+**O download para Windows está em pausa.** O Microsoft Defender está bloqueando o arquivo e vamos pedir que a Microsoft analise antes de colocar de volta.
 
 Depois disso, o launcher encontra e baixa as versões novas sozinho.
 
